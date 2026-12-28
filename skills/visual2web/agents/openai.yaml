@@ -1,0 +1,6 @@
+interface:
+  display_name: "Visual2Web · Videos y capturas a web"
+  short_description: "Convierte videos y capturas en una web interactiva"
+  default_prompt: "Usa $visual2web para analizar mis referencias y preguntarme lo necesario antes de preparar el roadmap en el chat."
+policy:
+  allow_implicit_invocation: true

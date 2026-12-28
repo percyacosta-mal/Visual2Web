@@ -1,6 +1,0 @@
-interface:
-  display_name: "Web desde referencias"
-  short_description: "Convierte videos y capturas en una web interactiva"
-  default_prompt: "Usa $web-desde-referencias para analizar mis referencias y preguntarme lo necesario antes de preparar el roadmap en el chat."
-policy:
-  allow_implicit_invocation: true
